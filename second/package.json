@@ -17,7 +17,7 @@
     "mysql": "^2.10.0",
     "node-env-file": "^0.1.8",
     "sc-redis": "^0.1.0",
-    "serve-static": "1.8.0",
+    "serve-static": "1.16.0",
     "socketcluster": "3.x.x",
     "socketcluster-client": "3.x.x"
   },
